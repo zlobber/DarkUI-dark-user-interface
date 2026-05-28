@@ -12,6 +12,6 @@ Small buttons with icons (highlighted)
 Checkbox, radio button, drop-down list
 # A sample of DarkUI (dark user interface) Windows
 
-https://heticx.ru/images/defenition/45-04.png
+![alt](https://heticx.ru/images/defenition/45-04.png)
 
-https://heticx.ru/winapi/a-ready-made-gui-template-for-the-c-program-dark-theme/
+[Download the project](https://heticx.ru/winapi/a-ready-made-gui-template-for-the-c-program-dark-theme/)
